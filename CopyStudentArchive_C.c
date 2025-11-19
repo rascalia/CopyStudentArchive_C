@@ -22,8 +22,12 @@ void main()
     /* DECLARATION: */
     FILE *studentFile;  /* student archive */
     FILE *studentFile2;  /* new student archive */
+    char nama[50];
 
     /* ALGORITHM: */
+    printf("Masukkan nama Anda: ");
+    scanf("%s", nama);
+    printf("Halo, %s! Selamat datang di aplikasi konsol. \n", nama);
     copyArchive(studentFile, studentFile2);
     printf("File copied! but after git commit");
     getch();
