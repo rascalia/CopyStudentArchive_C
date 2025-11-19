@@ -5,6 +5,7 @@
 /* DECLARATION: */
 /* all names that are used globally declared here */
 #include <stdio.h>
+#include <conio.h>
 #include "student.h"
 /*typedef struct {int id;
     char name[25];
@@ -24,7 +25,8 @@ void main()
 
     /* ALGORITHM: */
     copyArchive(studentFile, studentFile2);
-    printf("\n file copied!");
+    printf("File copied! but after git commit");
+    getch();
 }
 
 /*void copyArchive(FILE *studentFile1,
